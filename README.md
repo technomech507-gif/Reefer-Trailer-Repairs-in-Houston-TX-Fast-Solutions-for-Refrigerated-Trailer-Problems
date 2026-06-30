@@ -81,9 +81,7 @@ A fast diagnostic check is useless if the repair crew has to wait three business
 belt, sensor, or alternator. True commercial trailer specialists keep their warehouses stocked with a deep
 inventory of OEM parts to cut down on turn-around times and get your asset back on the road.
 
-3
-
-The Economic Impact of Minimizing Commercial Downtime
+3 The Economic Impact of Minimizing Commercial Downtime
 In the logistics sector, time translates directly into revenue. When a reefer trailer sits idle in a repair yard, it
 represents lost earning potential, missed driver hours, and potential supply chain bottlenecks for your clients.
 By establishing a preventative partnership for Reefer Trailer Repairs and Technomech Trailer Repair, you
